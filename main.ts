@@ -12,7 +12,7 @@ let score = 0
 let drop: game.LedSprite = null
 let dropX = 0
 let playerX = 0
-let dropSpeed = 1000
+let dropSpeed = 500
 playerX = 2
 let sprite = game.createSprite(2, 4)
 basic.forever(function () {
